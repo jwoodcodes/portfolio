@@ -13,6 +13,14 @@ export default function CardContainer() {
         projectPageRef="/leon-ai"
       />
       <ProjectCard
+        imgSrc="/projectionModelChart.png"
+        altText="Projection model results chart"
+        title="Beating an expert projection"
+        subTitle="A model, scored honestly"
+        siteDsc="Can a model predict weekly fantasy points better than a professional projection? Models built from box scores lost by 9% to 23%. A two-number correction per position beat it on two held-out seasons. Fixed splits, leakage tests, and the ideas that failed. Python, pandas, scikit-learn."
+        projectPageRef="/projection-model"
+      />
+      <ProjectCard
         imgSrc="/originalHome.png"
         altText="Rookie Guide"
         title="Rookie Guide"
