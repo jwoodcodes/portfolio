@@ -9,8 +9,8 @@ const inter = Inter({
 })
 
 export const metadata = {
-  title: 'Jay Wood | Full Stack Developer',
-  description: 'Portfolio of Jay Wood, a Full Stack Developer specializing in modern web applications.',
+  title: 'Jay Wood | AI Software Engineer',
+  description: 'Jay Wood builds AI products end to end, and measures whether the AI part is right. LLM applications, evaluation, TypeScript and Python.',
 }
 
 export default function RootLayout({ children }) {

@@ -15,7 +15,7 @@ export default function Footer() {
         />
       </Link>
       <div className={styles.myName}>© {new Date().getFullYear()} Jay Wood</div>
-      <Link href="https://www.linkedin.com/in/jay-wood-131432263/" target="_blank" className={styles.link}>
+      <Link href="https://www.linkedin.com/in/jay-wood-dev/" target="_blank" className={styles.link}>
         <Image
           src="/linkedin.png"
           width={24}

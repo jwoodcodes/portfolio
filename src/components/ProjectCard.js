@@ -10,7 +10,7 @@ export default function ProjectCard({imgSrc, altText, siteDsc, title, subTitle, 
             <Image src={imgSrc} height='200' width='350' alt={altText} className={styles.cardImg}/>
             <div className={styles.projectCardTitle}>{title}<br/>{subTitle}</div>
             <div className={styles.projectCardBriefDisc}>{siteDsc}</div>
-            <div className={styles.projectCardLinks}>Learn More & explore my journey building this app &rarr;</div>
+            <div className={styles.projectCardLinks}>How it works and what I learned &rarr;</div>
         </Link>
         
     )

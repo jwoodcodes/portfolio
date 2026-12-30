@@ -25,7 +25,7 @@ export default function DailyDynasties() {
           src="/DDDarkMain.png"
           width={1350}
           height={750}
-          alt="ebv project home page"
+          alt="Daily Dynasties screenshot 1"
           priority
           quality={90}
           className={styles.siteScreenshots}
@@ -36,7 +36,7 @@ export default function DailyDynasties() {
           <br />
           Daily Dynasties is a fantasy football content and user tools site
           built on a large backend and leveraging multiple databases and APIs.
-          Heavely interactive with real time user tools. Currently in production
+          Heavily interactive with real time user tools. Currently in production
           with active users
           <br />
           <br />
@@ -66,7 +66,7 @@ export default function DailyDynasties() {
           src="/DDDarkTradeAnalyzer.png"
           width={1350}
           height={750}
-          alt="ebv project shop page"
+          alt="Daily Dynasties screenshot 2"
           quality={90}
           className={styles.siteScreenshots}
         ></Image>
@@ -75,7 +75,7 @@ export default function DailyDynasties() {
             Goal and Reason for building
           </span>
           <br />
-          I built this app because I wanted to build a something that was based
+          I built this app because I wanted to build something that was based
           around content I was passionate about. I believed I could make a
           product that was unique and good enough to be a production application
           with active users. This project presented an opportunity to challenge
@@ -98,7 +98,7 @@ export default function DailyDynasties() {
           src="/DDDarkDynastyRankings.png"
           width={1350}
           height={750}
-          alt="ebv project shop page"
+          alt="Daily Dynasties screenshot 3"
           quality={90}
           className={styles.siteScreenshots}
         ></Image>
@@ -115,10 +115,10 @@ export default function DailyDynasties() {
           There are several interactive user tools on the site that require
           extensive and layered API calls. I had to do a lot of work with
           promises and async/await for the multiple API calls that were
-          neccessary.
+          necessary.
           <br /> <br />
-          The CSS was a challenge is places here as well as the layout changes
-          with user interaction and I had to find creative was to display a lot
+          The CSS was a challenge in places here as well as the layout changes
+          with user interaction and I had to find creative ways to display a lot
           of content on different screen sizes and keep a good UX for smaller
           screens.
         </p>
@@ -133,7 +133,7 @@ export default function DailyDynasties() {
           src="/DDDarkWeeklyProjections.png"
           width={1350}
           height={750}
-          alt="ebv project shop page"
+          alt="Daily Dynasties screenshot 4"
           quality={90}
           className={styles.siteScreenshots}
         ></Image>
