@@ -79,7 +79,7 @@ export default function Home() {
           PyTorch, scikit-learn, pandas. Vue, Nuxt, React, Next.js, Node.js. Postgres, MongoDB,
           Cloudflare Workers, Vercel, Firebase, Docker.
           <br /><br />
-          <a href="/Jay-Wood-Resume.pdf" className={styles.contactEmail}>
+          <a href="/Jay-Wood-Resume.pdf" className={styles.contactEmail} style={{ fontSize: "1.25rem" }}>
             Resume (PDF)
           </a>
         </div>
