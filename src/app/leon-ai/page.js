@@ -133,7 +133,7 @@ export default function LeonAI() {
                     <br />
                     LeonAI is also available to coding agents as an MCP server. It exposes three tools: one that answers a stats question in plain English, one that runs SQL the agent writes itself, and one that lists the tables it can read.
                     <br /> <br />
-                    Because that SQL comes from an agent I do not control, every query is parsed with the real Postgres parser and refused unless it is a single SELECT over five stats tables, then run in a read-only transaction with a time limit. Results are capped at 50 rows so a large result cannot flood the agent&apos;s context, and a refused query returns the reason so the agent can correct itself.
+                    Because that SQL comes from an agent I do not control, every query is parsed with the real Postgres parser and refused unless it is a single SELECT over five stats tables, then run in a read-only transaction with a time limit, on a database role that can only read those five tables. Three layers, so no single one has to be perfect. Results are capped at 50 rows so a large result cannot flood the agent&apos;s context, and a refused query returns the reason so the agent can correct itself.
                     <br /> <br />
                     The server runs locally over stdio. A hosted version would need sign-in and rate limits, which I have not built.
                 </p>
