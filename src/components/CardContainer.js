@@ -6,37 +6,28 @@ export default function CardContainer() {
     <div className={styles.cardGridContainer}>
       <ProjectCard
         imgSrc="/OTCEngineMain.png"
-        altText="OTC Fantasy"
-        title="OTC Fantasy"
-        subTitle="AI Powered Fantasy Data"
-        siteDsc="Fantasy football platform featuring an AI-driven natural language search, market-based dynasty values, and interactive tools. Built with a custom evals pipeline."
-        projectPageRef="/otcFantasy"
+        altText="LeonAI"
+        title="LeonAI"
+        subTitle="Plain-English questions, answered from SQL"
+        siteDsc="Ask a football question and get an answer from 25 seasons of stats. A language model writes the SQL, a parser-based guard allows only safe read-only queries, and six models across three providers back each other up. Next.js, TypeScript, Postgres."
+        projectPageRef="/leon-ai"
+      />
+      <ProjectCard
+        imgSrc="/originalHome.png"
+        altText="Rookie Guide"
+        title="Rookie Guide"
+        subTitle="Prospect data explorer (client work)"
+        siteDsc="Built for FFAstronauts: filter, sort and group college prospects across 20+ categories, with player pages and comparison charts. The client reported about three times the prior year's sales. React, Next.js, AG Grid, MongoDB."
+        projectPageRef="/prospectDataVisualizer"
       />
       <ProjectCard
         imgSrc="/DDDarkTradeAnalyzer.png"
         altText="Daily Dynasties"
         title="Daily Dynasties"
-        subTitle="data & interactive user tools app"
-        siteDsc="Content and tools site built on a large backend and leveraging multiple databases and APIs. Heavely interactive with real time user tools. Built using React, Nextjs, and MongoDb"
+        subTitle="Fantasy football tools site"
+        siteDsc="A tools site I built and ran for four seasons with active users: a trade analyzer connected to users' Sleeper leagues, player values and sortable data tables. React, Next.js, MongoDB."
         projectPageRef="/dailyDynasties"
       />
-      <ProjectCard
-        imgSrc="/originalHome.png"
-        altText="Prospect Data Visualizer"
-        title="Rookie Guide"
-        subTitle="Football Data Visualizer"
-        siteDsc="A football prospect data interface with interactive filters and comaparison visualizations. Built using React, Nextjs, AgGrid, and MongoDb"
-        projectPageRef="/prospectDataVisualizer"
-      />
-      {/* <ProjectCard
-        imgSrc="/unMain.png"
-        altText="UN Projections Builder"
-        title="Projections Builder"
-        subTitle="Football Projections App"
-        siteDsc="A football projection builder with a user friendly interface and data visualizations. Built using React, Nextjs, AgGrid, and MongoDb"
-        projectPageRef="/projectionsBuilder"
-      /> */}
-
     </div>
   );
 }

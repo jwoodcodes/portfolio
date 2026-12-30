@@ -26,11 +26,11 @@ export default function Home() {
         </div>
 
         <div className={styles.heroContent}>
-          <h2 className={styles.heroSubtitle}>Full Stack Developer</h2>
+          <h2 className={styles.heroSubtitle}>AI Software Engineer</h2>
           <h1 className={styles.heroTitle}>Jay Wood</h1>
           <p className={styles.heroDescription}>
-            Building robust, user-friendly applications with modern technologies.
-            I transform abstract concepts into tangible, high-quality digital products.
+            I build AI products end to end, and I measure whether the AI part is right.
+            Currently building subscriber tools and leading AI assistant evaluation at Fantasy Points.
           </p>
           <Link href="#projects" className={styles.heroCta}>
             View My Work
@@ -38,9 +38,25 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Current work */}
+      <section className={styles.section} id="now">
+        <h2 className={styles.sectionHeader}>What I Do Now</h2>
+        <div className={styles.aboutContent}>
+          <strong>Full Stack Developer at Fantasy Points</strong>, since February 2026.
+          <br /><br />
+          I lead evaluation of the company&apos;s AI assistant: what a good answer is, a question set
+          built from real usage, a held-back set kept unseen, and a measured baseline before anything
+          is changed.
+          <br /><br />
+          I also build the paid tools subscribers use to run their leagues: playoff and title odds,
+          trade tools, live scoring, league imports from seven providers, and a daily fantasy lineup
+          optimizer with a contest simulation engine. Vue, Nuxt, TypeScript, Cloudflare Workers.
+        </div>
+      </section>
+
       {/* Projects Section */}
       <section className={styles.section} id="projects">
-        <h2 className={styles.sectionHeader}>Recent Work</h2>
+        <h2 className={styles.sectionHeader}>Projects</h2>
         <CardContainer />
       </section>
 
@@ -50,9 +66,22 @@ export default function Home() {
         <div className={styles.aboutContent}>
           I build the tools I wish existed.
           <br /><br />
-          I am a developer always trying to build products and apps that are a joy to use and bring value to users. Whether it&apos;s complex fantasy sports analytics engines or polished business platforms, my goal is always the same: to build something unique, useful, and production-ready.
+          I started by building fantasy football tools for myself, then for paying users, then for
+          clients. Along the way the work moved toward data, models and AI: prediction models scored
+          on data they have not seen, a plain-English question interface over a stats database, and
+          now evaluating an AI assistant used by real subscribers.
           <br /><br />
-          I specialize in the full stack, leveraging technologies like React, Next.js, SQL databases and the most up to date AI tools to engineer complete solutions. From the database structure to the final pixel, I ensure every layer is built with purpose, performance, and the user in mind.
+          I am most useful where a product needs both halves: someone who can ship the interface and
+          the services, and who will not call the model good until there is a number that says so.
+          <br /><br />
+          <strong>Skills:</strong> TypeScript, JavaScript, Python, SQL. LLM applications, prompt
+          engineering, structured output, tool calling, text-to-SQL, LLM evaluation, AI coding agents.
+          PyTorch, scikit-learn, pandas. Vue, Nuxt, React, Next.js, Node.js. Postgres, MongoDB,
+          Cloudflare Workers, Vercel, Firebase, Docker.
+          <br /><br />
+          <a href="/Jay-Wood-Resume.pdf" className={styles.contactEmail} style={{ fontSize: "1.25rem" }}>
+            Resume (PDF)
+          </a>
         </div>
       </section>
 
